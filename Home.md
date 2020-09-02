@@ -13,8 +13,9 @@ Welcome to the project-docs wiki!
 the columns available vary significantly but I think what's almost always available is
 - supplier name
 - amount
-- what's sometimes available in a column or a section heading is
-description of goods
+
+what's sometimes available in a column or a section heading is
+- description of goods
 - department
 - period - e.g. 1-Mar or May
 - facility e.g. hostpital name
