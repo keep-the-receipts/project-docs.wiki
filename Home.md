@@ -10,6 +10,20 @@ Welcome to the project-docs wiki!
 
 ## Proposed target data format:
 
+the columns available vary significantly but I think what's almost always available is
+- supplier name
+- amount
+- what's sometimes available in a column or a section heading is
+description of goods
+- department
+- period - e.g. 1-Mar or May
+- facility e.g. hostpital name
+- province or national department name
+- supplier Central Supplier Database (CSD) number
+- director names
+- Supplier address
+- District name (health or municipality?)
+
 One spreadsheet per file, and one worksheet per "dataset" where a "dataset" is one table structure in a file. So if a file has the same table across many pages, that can be one dataset. If a PDF has 7 different table structures, each for a different provincial department, for example, it'd have 7 different "datasets". 
 
 I think that'd help because of the variety in available columns from one table to the next, and people don't have to manually ensure all possible columns are present in the same order to get all the tables from a PDF into the same arrangement. The import tool can pick from what's available and use that.
