@@ -16,6 +16,9 @@ The long term goal of this is to show how useful this data is, and normalise pub
 4. Extract text to tables
 5. Clean up the data so that there is exactly one row per "Procurement process" and columns are named consistently
 
+Screencast: Tabula and LibreOffice Calc tips and tricks for extracting and cleaning the data
+[![Extracting tables from PDFs](https://i.imgur.com/abMhZMb.png)](https://youtu.be/mIplC_sIeHs)
+
 ## Proposed target data format:
 
 the columns available vary significantly but I think what's almost always available is
