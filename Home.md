@@ -1,3 +1,7 @@
+The COVID-19 procurement data is at http://ocpo.treasury.gov.za/COVID19/Pages/default.aspx - (the national and provincial links are in the header)
+
+The files there are all PDFs, but there is a lot of important data in tables. We are extracting the data to a consistent format for easier search, analysis, and whatever else you come up with!
+
 [Project board](https://github.com/orgs/South-Africa-Government-Procurement/projects/1)
 
 ## The task
