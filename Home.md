@@ -35,3 +35,8 @@ I think that'd help because of the variety in available columns from one table t
 
 Alternatively, CSVs in a folder structure similar to the spreadsheets and worksheets arrangement described here might make comparison of multiple proposals of a file easier.
 
+## Resources
+
+- [Procurement guide](procurement.vulekamali.gov.za/) - learn about the rules and data around government spending on goods and services
+- [Guide to Covid19 Procurement Data Collection, Publication & Visualization #public](https://docs.google.com/document/d/1VTqbBRuxEH3N1wLo5ozDFqLYNzMhxqOMh-bD6U1IYq0/edit?ts=5f50a352)
+- [Open Contracting Data Standard](https://www.open-contracting.org/data-standard/)
