@@ -29,7 +29,6 @@ All data should be normalised to the following column names. If in doubt, normal
 
 | Standard column name | Common variations in source data |
 |----------------------|----------------------------------|
-
 | `buyer_name` |  |
 | `supplier_name` | `Supplier Name` |
 | `amount_value_zar` |  |
