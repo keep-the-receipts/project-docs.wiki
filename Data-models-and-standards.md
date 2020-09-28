@@ -14,6 +14,24 @@ This format does not attempt to normalise different ways of writing the same sup
 This format does not attempt to represent multiple values, like multiple directors as distinct values associated with a single amount. Another format can do that.
 
 
+### File locations
+
+Extracted files should represent the scope of the file.
+
+For files from the [OCPO data](http://ocpo.treasury.gov.za/COVID19/Pages/default.aspx), use the following structure to name your file:
+
+- National Departments e.g. `National Departments`
+  - _Department name_ e.g. `National Departments/The Presidency`
+    - Public entity or sub-department without abbreviation e.g. `National Departments/The Presidency/Department of Planning, Monitoring and Evaluation`
+      - Filename e.g. ``National Departments/The Presidency/Department of Planning, Monitoring and Evaluation/PLANNING MONITORING and EVALUATION - Covid -19 Expenditure.csv'
+- Provincial Government e.g. `Provincial Government`
+  - Province e.g. `Provincial Government/Gauteng/`
+    - All departments e.g. `Provincial Government/Gauteng/Departments/GAUTENG PROVINCIAL GOVERNMENT.csv`
+    - Specific department e.g. `Provincial Government/Gauteng/Human Settlements/GAUTENG HUMAN SETTLEMENTS Procurement for COVID-19 Report.csv`
+
+
+
+
 ### Multiple values in a field
 
 Multiple values should ideally be placed on different lines inside the cell. In LibreOffice Calc, a new line can be created using Control+Enter while editing the cell.
