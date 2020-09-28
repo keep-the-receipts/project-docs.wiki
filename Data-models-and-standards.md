@@ -49,7 +49,7 @@ All data should be normalised to the following column names. If in doubt, normal
 |----------------------|----------------------------------|----------------|-------------|
 | `buyer_name` |  | Eastern Cape Department of Health | This might have to be combined from the province name and "Department of" and the worksheet or page or table heading that the data comes from |
 | `supplier_name` | `Supplier Name` |
-| `amount_value_zar` | `Amount`, `Order Price` |
+| `order_amount_zar` | `Amount`, `Order Price` |
 | `items_description` |  |
 | `items_quantity` |  |
 | `director_names` | `Director Name` |
