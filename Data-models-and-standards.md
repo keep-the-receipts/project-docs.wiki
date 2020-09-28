@@ -50,17 +50,27 @@ All data should be normalised to the following column names. If in doubt, normal
 | `buyer_name` |  | Eastern Cape Department of Health | This might have to be combined from the province name and "Department of" and the worksheet or page or table heading that the data comes from |
 | `supplier_name` | `Supplier Name` |
 | `order_amount_zar` | `Amount`, `Order Price` |
+| `invoice_amount_zar`
+| `payment_amount_zar` |
+| `cost_per_unit_zar` |
 | `items_description` |  |
 | `items_quantity` |  |
+| `items_unit` |
 | `director_names` | `Director Name` |
 | `director_surnames` | `Director Surname` |
 | `director_names_and_surnames` |  |
 | `company_registration_number` | `Company Registration` |
 | `central_supplier_database_number` | `CSD Supplier Number` |
-| `implementation_location` |  |
 | `implementation_location_province` | `Province` |
 | `implementation_location_district_municipality` | `District` |
 | `implementation_location_local_municipality` |  |
 | `implementation_location_facility` | `Hospital` |
 | `implementation_location_other` | `Locality` |
 | `procurement_method` |  |
+| `state_employee` |
+| `award_date` |
+| `invoice_date` |
+| `invoice_receipt_date` |
+| `payment_number` |
+| `payment_period` |
+| `bbbee_status` |
