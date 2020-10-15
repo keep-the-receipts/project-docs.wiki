@@ -71,6 +71,8 @@ All data should be normalised to the following column names. If in doubt, normal
 | `award_date` |
 | `invoice_date` |
 | `invoice_receipt_date` |
+| `invoice_number` |
+| `order_number` |
 | `payment_number` |
 | `payment_period` |
 | `bbbee_status` |
