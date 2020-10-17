@@ -49,10 +49,10 @@ All data should be normalised to the following column names. If in doubt, normal
 |----------------------|----------------------------------|----------------|-------------|
 | `buyer_name` |  | Eastern Cape Department of Health | This might have to be combined from the province name and "Department of" and the worksheet or page or table heading that the data comes from |
 | `supplier_name` | `Supplier Name` |
-| `order_amount_zar` | `Amount`, `Order Price` |
-| `invoice_amount_zar`
-| `payment_amount_zar` |
-| `cost_per_unit_zar` |
+| `order_amount_zar` | `Amount`, `Order Price`, `TOTAL EXP AND COMMITMENTS FOR THE DEPARTMENT` | Use this for the total of this record - paid or not - what did the organ of state commit to pay for these items? |
+| `invoice_amount_zar` | | | JD is not sure why this was added and how this is supposed to differ from `order_amount_zar` right now - the thinking was possible for when it's clear that a record corresponds to a single invoice, while one order might have multiple invoices - be careful using this until its definition is decided. |
+| `payment_amount_zar` | `TOTAL PRICE (ATTACHED BAS DISBURSEMENT PER PAYEE REPORT)` | `1234.56`, `0`, sometimes blank | Use this when it is clear this is an amount that has actually been paid to the supplier's bank account. |
+| `cost_per_unit_zar` | `UNIT PRICE` |
 | `items_description` |  |
 | `items_quantity` |  |
 | `items_unit` |
