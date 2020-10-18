@@ -33,6 +33,11 @@ Create a new dataset for each file that has not been uploaded.
 | Name | Descriptive name of this file to distinguish from other files, e.g. `Free State Provincial Treasury pass 1` or `Eastern Cape all departments` |
 | Description | Short description of what this file represents - e.g. `COVID-19 orders by Free State Provincial Treasury uploaded to OCPO website as PDF` |
 | Provenance | Summary of the journey of this data from where we got it to uploading, including handles of those involved, e.g. Downloaded PDf from OCPO; Lali-Sed extracted CSV from PDF; Fred Bloggs renamed and formatted columns for import. |
+| Online source | The original source URL |
+| Trusted archive URL | Make archive.org visit the Online source URL by pasting the URL into their [Save Page Now](https://archive.org/web/) feature |
+| Dataset version description | `Initial version` is fine for the first upload. |
+| File | Upload the CSV there |
+
 
 ## Corrections
 
