@@ -27,6 +27,8 @@ Clean the columns to be imported according to the [Abstract Records of Amounts](
 
 Review files according to the [review guidelines](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
 
+Drag the task to the "Data passes visual inspection" column on the project board when merged.
+
 
 # 6. Import a file to data.keepthereceipts.org.za
 
