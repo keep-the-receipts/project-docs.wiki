@@ -76,3 +76,40 @@ All data should be normalised to the following column names. If in doubt, normal
 | `payment_number` |
 | `payment_period` |
 | `bbbee_status` |
+
+
+### Buyer Name
+
+Generally write names in full, and not just the acronym, e.g. `Department of Health` and not `DOH`. Use commas, hyphens and capitalisation the way they do in their logo.
+
+
+#### Provincial departments:
+
+Combine the province name, the test "Department of", and the department name, unless it reads weirdly. e.g.
+
+`Free State Department of Health` or `Eastern Cape Department of Social Development` but `Free State Provincial Treasury` and `Free State Office of the Premier` and not `Free State Department of Provincial Treasury` and not `Free State Department of the Office of the Premier`.
+
+Take a look at the department's logo if you're unsure - that would even take precedence over the convention described here.
+
+The goal of this convention is that the name should stand on its own - you shouldn't rely on a province field to know who the record is about.
+
+
+#### National departments
+
+Combine "Department of" and the department name, unless it reads weirdly. e.g.
+
+`Department of Higher Education` but not `Department of The Presidency` or `Department of Parliament` - instead use `The Presidency` and `Parliament`
+
+
+#### Public Entities
+
+National, Provincial and Municipal:
+
+Just use their name in full, but if they're commonly known by their acronym, include their acronym in parentheses at the end of their name. If in doubt, use what's on their logo.
+
+
+#### Municipalities
+
+Write their name in full with the word "Municipality" at the end. Do not specify Metro, District or Local in the name. This is because they seem to use just name and "Municipality" for official references in gazettes.
+
+Be sure to also set `implementation_location_province` for all municipalities, `implementation_location_district` for locals and districts, and `implementation_location_local_municipality` for local municipalities.
