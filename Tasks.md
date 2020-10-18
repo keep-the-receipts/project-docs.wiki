@@ -7,6 +7,8 @@ Please also read the [Frequently Asked Questions](https://github.com/South-Afric
 
 # 2. Ensure the files are in their correct locations
 
+[Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
+
 
 # 3. Name columns that fit in our defined data model
 
