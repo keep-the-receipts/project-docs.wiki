@@ -48,6 +48,11 @@ Create a new dataset for each file that has not been uploaded.
 
 Visit https://keepthereceipts.org.za and check that the file looks right - that the key columns are working properly.
 
+Drag the task to the _Data uploaded to portal_ column on the project board when uploaded.
+
+Remember to thank the person in the datset and let them know that it's available on keepthereceipts.org.za when done.
+
+
 ## Corrections
 
 Corrections to alread-uploaded files are added as **new dataset versions** to the existing dataset, with a note in the version description explaining what is being corrected - e.g. "Fix buyer_name column".
