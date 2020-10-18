@@ -43,3 +43,7 @@ Visit https://keepthereceipts.org.za and check that the file looks right - that 
 ## Corrections
 
 Corrections to alread-uploaded files are added as **new dataset versions** to the existing dataset, with a note in the version description explaining what is being corrected - e.g. "Fix buyer_name column".
+
+# 6. Review open pull requests for extracted files
+
+Review files according to the [review guidelines](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
