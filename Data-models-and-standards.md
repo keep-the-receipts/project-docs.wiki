@@ -45,37 +45,37 @@ If the data was not split onto multiple lines in the source document, don't spli
 
 All data should be normalised to the following column names. If in doubt, normalise what you can, and ask someone for help.
 
-| Standard column name | Common variations in source data | Example values | Description |
-|----------------------|----------------------------------|----------------|-------------|
-| `buyer_name` |  | Eastern Cape Department of Health | This might have to be combined from the province name and "Department of" and the worksheet or page or table heading that the data comes from. [Read more](#buyer-name) |
-| `supplier_name` | `Supplier Name` |
-| `order_amount_zar` | `Amount`, `Order Price`, `TOTAL EXP AND COMMITMENTS FOR THE DEPARTMENT` | Use this for the total of this record - paid or not - what did the organ of state commit to pay for these items? |
-| `invoice_amount_zar` | | | JD is not sure why this was added and how this is supposed to differ from `order_amount_zar` right now - the thinking was possible for when it's clear that a record corresponds to a single invoice, while one order might have multiple invoices - be careful using this until its definition is decided. |
-| `payment_amount_zar` | `TOTAL PRICE (ATTACHED BAS DISBURSEMENT PER PAYEE REPORT)` | `1234.56`, `0`, sometimes blank | Use this when it is clear this is an amount that has actually been paid to the supplier's bank account. |
-| `cost_per_unit_zar` | `UNIT PRICE` |
-| `items_description` |  |
-| `items_quantity` |  |
-| `items_unit` |
-| `director_names` | `Director Name` |
-| `director_surnames` | `Director Surname` |
-| `director_names_and_surnames` |  |
-| `company_registration_number` | `Company Registration` |
-| `central_supplier_database_number` | `CSD Supplier Number` |
-| `implementation_location_province` | `Province` |
-| `implementation_location_district_municipality` | `District` |
-| `implementation_location_local_municipality` |  |
-| `implementation_location_facility` | `Hospital` |
-| `implementation_location_other` | `Locality` |
-| `procurement_method` |  |
-| `state_employee` |
-| `award_date` |
-| `invoice_date` |
-| `invoice_receipt_date` |
-| `invoice_number` |
-| `order_number` |
-| `payment_number` |
-| `payment_period` |
-| `bbbee_status` |
+| Standard column name | Formatting | Common variations in source data | Example values | Description |
+|----------------------|------|----------------------------------|----------------|-------------|
+| `buyer_name` | String. [Buyer Name](#buyer-name) | Eastern Cape Department of Health | This might have to be combined from the province name and "Department of" and the worksheet or page or table heading that the data comes from. |
+| `supplier_name` | | `Supplier Name` |
+| `order_amount_zar` | Decimal. [Amount ZAR](#amount-zar-columns) | `Amount`, `Order Price`, `TOTAL EXP AND COMMITMENTS FOR THE DEPARTMENT` | Use this for the total of this record - paid or not - what did the organ of state commit to pay for these items? |
+| `invoice_amount_zar` | Decimal. [Amount ZAR](#amount-zar-columns) | | | JD is not sure why this was added and how this is supposed to differ from `order_amount_zar` right now - the thinking was possible for when it's clear that a record corresponds to a single invoice, while one order might have multiple invoices - be careful using this until its definition is decided. |
+| `payment_amount_zar` | Decimal. [Amount ZAR](#amount-zar-columns) | `TOTAL PRICE (ATTACHED BAS DISBURSEMENT PER PAYEE REPORT)` | `1234.56`, `0`, sometimes blank | Use this when it is clear this is an amount that has actually been paid to the supplier's bank account. |
+| `cost_per_unit_zar` | Decimal. [Amount ZAR](#amount-zar-columns) | `UNIT PRICE` |
+| `items_description` | String |
+| `items_quantity` | String |
+| `items_unit` | String |
+| `director_names` | String | `Director Name` |
+| `director_surnames` | String | `Director Surname` |
+| `director_names_and_surnames` | String | |
+| `company_registration_number` | String | `Company Registration` |
+| `central_supplier_database_number` | String | `CSD Supplier Number` |
+| `implementation_location_province` | String | `Province` |
+| `implementation_location_district_municipality` | String | `District` |
+| `implementation_location_local_municipality` | String | |
+| `implementation_location_facility` | String | `Hospital` |
+| `implementation_location_other` | String | `Locality` |
+| `procurement_method` | String |
+| `state_employee` | String |
+| `award_date` | [Date](#date-columns)
+| `invoice_date` | [Date](#date-columns)
+| `invoice_receipt_date` | [Date](#date-columns)
+| `invoice_number` | String
+| `order_number` | String
+| `payment_number` | String
+| `payment_period` | String
+| `bbbee_status` | String
 
 
 ### Buyer Name
