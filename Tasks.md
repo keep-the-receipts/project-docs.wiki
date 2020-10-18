@@ -22,7 +22,13 @@ For columns that don't fit in the data model, [check if there's already an issue
 
 Clean the columns to be imported according to the [Abstract Records of Amounts](Data-models-and-standards#abstract-records-of-amounts) format
 
-# 5. Import a file to data.keepthereceipts.org.za
+
+# 5. Review open pull requests for extracted files
+
+Review files according to the [review guidelines](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
+
+
+# 6. Import a file to data.keepthereceipts.org.za
 
 Create a new dataset for each file that has not been uploaded.
 
@@ -43,7 +49,3 @@ Visit https://keepthereceipts.org.za and check that the file looks right - that 
 ## Corrections
 
 Corrections to alread-uploaded files are added as **new dataset versions** to the existing dataset, with a note in the version description explaining what is being corrected - e.g. "Fix buyer_name column".
-
-# 6. Review open pull requests for extracted files
-
-Review files according to the [review guidelines](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
