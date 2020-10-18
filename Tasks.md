@@ -38,6 +38,7 @@ Create a new dataset for each file that has not been uploaded.
 | Dataset version description | `Initial version` is fine for the first upload. |
 | File | Upload the CSV there |
 
+Visit https://keepthereceipts.org.za and check that the file looks right - that the key columns are working properly.
 
 ## Corrections
 
