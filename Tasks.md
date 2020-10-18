@@ -21,3 +21,19 @@ For columns that don't fit in the data model, [check if there's already an issue
 # 4. Format the renamed columns to be imported according to the specification
 
 Clean the columns to be imported according to the [Abstract Records of Amounts](Data-models-and-standards#abstract-records-of-amounts) format
+
+# 5. Import a file to data.keepthereceipts.org.za
+
+Create a new dataset for each file that has not been uploaded.
+
+| Field | How to fill it |
+|-------|----------------|
+| Repository | `PSAM/OpenUp and volunteers first-pass` for the pass-1 files of this collaboration project |
+| Current version | Leave blank - it gets set automatically on save |
+| Name | Descriptive name of this file to distinguish from other files, e.g. `Free State Provincial Treasury pass 1` or `Eastern Cape all departments` |
+| Description | Short description of what this file represents - e.g. `COVID-19 orders by Free State Provincial Treasury uploaded to OCPO website as PDF` |
+| Provenance | Summary of the journey of this data from where we got it to uploading, including handles of those involved, e.g. Downloaded PDf from OCPO; Lali-Sed extracted CSV from PDF; Fred Bloggs renamed and formatted columns for import. |
+
+## Corrections
+
+Corrections to alread-uploaded files are added as **new dataset versions** to the existing dataset, with a note in the version description explaining what is being corrected - e.g. "Fix buyer_name column".
