@@ -8,18 +8,6 @@ The long term goal of this is to show how useful this data is, and normalise pub
 
 [Project board](https://github.com/orgs/South-Africa-Government-Procurement/projects/1)
 
-## The task
-
-1. Take a PDF from the OCPO [National](http://ocpo.treasury.gov.za/COVID19/Pages/Reporting-National-Departments.aspx) or [Provincial](http://ocpo.treasury.gov.za/COVID19/Pages/Reporting-Provincial-Government.aspx) files
-2. Check if text can be extracted into tables (e.g. using [Tabula](https://tabula.technology/) or your favourite tool)
-3. If there's no text, only images of text, or if the text is too garbled, first OCR, then it should be extractable as tables
-4. Extract text to tables
-5. Clean up the data into the [Abstract Records of Amounts](Data-models-and-standards#abstract-records-of-amounts) format
-
-Screencast: Tabula and LibreOffice Calc tips and tricks for extracting and cleaning the data
-[![Extracting tables from PDFs](https://i.imgur.com/abMhZMb.png)](https://youtu.be/mIplC_sIeHs)
-
-
 
 ## Resources
 
