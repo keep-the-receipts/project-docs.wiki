@@ -63,19 +63,19 @@ All data should be normalised to the following column names. If in doubt, normal
 | `central_supplier_database_number` | `CSD Supplier Number` | | String |
 | `implementation_location_province` | `Province` but **not** `Company Location` | | String |
 | `implementation_location_district_municipality` | String | `District` |
-| `implementation_location_local_municipality` | String | |
-| `implementation_location_facility` | String | `Hospital` |
-| `implementation_location_other` | String | `Locality` |
-| `procurement_method` | String |
-| `state_employee` | String |
-| `award_date` | [Date](#date-columns)
-| `invoice_date` | [Date](#date-columns)
-| `invoice_receipt_date` | [Date](#date-columns)
-| `invoice_number` | String
-| `order_number` | String
-| `payment_number` | String
-| `payment_period` | String
-| `bbbee_status` | String
+| `implementation_location_local_municipality` | | String |
+| `implementation_location_facility` | `Hospital` | String |
+| `implementation_location_other` | `Locality` | String |
+| `procurement_method` | | String |
+| `state_employee` | | String |
+| `award_date` | | | [Date](#date-columns)
+| `invoice_date` | | | [Date](#date-columns)
+| `invoice_receipt_date` | | | [Date](#date-columns)
+| `invoice_number` | | | String
+| `order_number` | | | String
+| `payment_number` | | | String
+| `payment_period` | | | String
+| `bbbee_status` | | | String
 
 
 ### Buyer Name
