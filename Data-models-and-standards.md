@@ -47,7 +47,7 @@ All data should be normalised to the following column names. If in doubt, normal
 
 | Standard column name | Common variations in source data | Example values | Description |
 |----------------------|----------------------------------|----------------|-------------|
-| `buyer_name` |  | Eastern Cape Department of Health | This might have to be combined from the province name and "Department of" and the worksheet or page or table heading that the data comes from |
+| `buyer_name` |  | Eastern Cape Department of Health | This might have to be combined from the province name and "Department of" and the worksheet or page or table heading that the data comes from. [Read more](#buyer-name) |
 | `supplier_name` | `Supplier Name` |
 | `order_amount_zar` | `Amount`, `Order Price`, `TOTAL EXP AND COMMITMENTS FOR THE DEPARTMENT` | Use this for the total of this record - paid or not - what did the organ of state commit to pay for these items? |
 | `invoice_amount_zar` | | | JD is not sure why this was added and how this is supposed to differ from `order_amount_zar` right now - the thinking was possible for when it's clear that a record corresponds to a single invoice, while one order might have multiple invoices - be careful using this until its definition is decided. |
