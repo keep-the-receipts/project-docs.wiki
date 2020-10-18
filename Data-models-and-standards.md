@@ -46,22 +46,22 @@ If the data was not split onto multiple lines in the source document, don't spli
 All data should be normalised to the following column names. If in doubt, normalise what you can, and ask someone for help.
 
 | Standard column name | Common variations in source data | Example values | Description |
-|----------------------|------|----------------------------------|----------------|-------------|
+|----------------------|----------------------------------|----------------|-------------|
 | `buyer_name` | Usually a PDF is about one buyer department or entity. Some provinces have one file with many departments - only then is there already such a column. | Eastern Cape Department of Health | String. [Buyer Name details](#buyer-name) |
 | `supplier_name` | | `Supplier Name` |
 | `order_amount_zar` | `Amount`, `Order Price`, `TOTAL EXP AND COMMITMENTS FOR THE DEPARTMENT` | Decimal. [Amount ZAR](#amount-zar-columns). Use this for the total of this record - paid or not - what did the organ of state commit to pay for these items? |
 | `invoice_amount_zar`  | | | Decimal. [Amount ZAR](#amount-zar-columns). JD is not sure why this was added and how this is supposed to differ from `order_amount_zar` right now - the thinking was possible for when it's clear that a record corresponds to a single invoice, while one order might have multiple invoices - be careful using this until its definition is decided. |
 | `payment_amount_zar`  | `TOTAL PRICE (ATTACHED BAS DISBURSEMENT PER PAYEE REPORT)` | `1234.56`, `0`, sometimes blank | Decimal. [Amount ZAR](#amount-zar-columns). Use this when it is clear this is an amount that has actually been paid to the supplier's bank account. |
-| `cost_per_unit_zar` | Decimal. [Amount ZAR](#amount-zar-columns) | `UNIT PRICE` |
-| `items_description` | String |
-| `items_quantity` | String |
-| `items_unit` | String |
-| `director_names` | String | `Director Name` |
-| `director_surnames` | String | `Director Surname` |
-| `director_names_and_surnames` | String | |
-| `company_registration_number` | String | `Company Registration` |
-| `central_supplier_database_number` | String | `CSD Supplier Number` |
-| `implementation_location_province` | String | `Province` |
+| `cost_per_unit_zar` | `UNIT PRICE` | | Decimal. [Amount ZAR](#amount-zar-columns) |
+| `items_description` | | | String |
+| `items_quantity` | | | String |
+| `items_unit` | | | String |
+| `director_names` | | | String | `Director Name` |
+| `director_surnames` | | | String | `Director Surname` |
+| `director_names_and_surnames` |  | | String |
+| `company_registration_number` | `Company Registration` | String |
+| `central_supplier_database_number` | `CSD Supplier Number` | | String |
+| `implementation_location_province` | `Province` but **not** `Company Location` | | String |
 | `implementation_location_district_municipality` | String | `District` |
 | `implementation_location_local_municipality` | String | |
 | `implementation_location_facility` | String | `Hospital` |
