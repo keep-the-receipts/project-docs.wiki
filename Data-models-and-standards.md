@@ -113,3 +113,22 @@ Just use their name in full, but if they're commonly known by their acronym, inc
 Write their name in full with the word "Municipality" at the end. Do not specify Metro, District or Local in the name. This is because they seem to use just name and "Municipality" for official references in gazettes.
 
 Be sure to also set `implementation_location_province` for all municipalities, `implementation_location_district` for locals and districts, and `implementation_location_local_municipality` for local municipalities.
+
+
+### Amount ZAR columns
+
+Format the ZAR columns - at least the ones named as above that will get imported as decimal numbers - according to the following rules
+
+- Only decimal numbers or completely blank cells
+- No thousand separator (usually space or comma)
+- Period (`.`) as decimal separator
+- Remove any whitespace
+- Remove any currency e.g. `R`
+- Remove any hypens(`-`) or other ways of indicating "Not available" like `n/a`
+
+If the column name or something else suggests that the column is in thousands, **do not** just multiply by a thousand - at that point we need to introduce a _factor_ column or something that would accompany the number, so that the number can be stored with the precision it has (thousands of rands) and its factor, and presented as _n thousand rands_ or something like that.
+
+
+### Date columns
+
+Format date columns - at least the ones named according to the above table - as ISO 8601 dates, e.g. `2020-05-23`.
