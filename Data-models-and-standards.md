@@ -132,3 +132,5 @@ If the column name or something else suggests that the column is in thousands, *
 ### Date columns
 
 Format date columns - at least the ones named according to the above table - as ISO 8601 dates, e.g. `2020-05-23`.
+
+**Do not** add a day component like `01` or `31` to partial dates that include only a year and month - rather leave them as they are, or format them as a partial ISO 8601 date, e.g. `2020-05` for May 2020.
