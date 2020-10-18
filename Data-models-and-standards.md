@@ -64,10 +64,10 @@ All data should be normalised to the following column names. If in doubt, normal
 | `implementation_location_province` | `Province` but **not** `Company Location` | | String |
 | `implementation_location_district_municipality` | String | `District` |
 | `implementation_location_local_municipality` | | String |
-| `implementation_location_facility` | `Hospital` | String |
-| `implementation_location_other` | `Locality` | String |
-| `procurement_method` | | String |
-| `state_employee` | | String |
+| `implementation_location_facility` | `Hospital` | | String |
+| `implementation_location_other` | `Locality` | | String |
+| `procurement_method` | | | String |
+| `state_employee` | | | String |
 | `award_date` | | | [Date](#date-columns)
 | `invoice_date` | | | [Date](#date-columns)
 | `invoice_receipt_date` | | | [Date](#date-columns)
