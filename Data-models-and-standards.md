@@ -56,13 +56,13 @@ All data should be normalised to the following column names. If in doubt, normal
 | `items_description` | | | String |
 | `items_quantity` | | | String |
 | `items_unit` | | | String |
-| `director_names` | | | String | `Director Name` |
-| `director_surnames` | | | String | `Director Surname` |
-| `director_names_and_surnames` |  | | String |
+| `director_names` | `Director Name` | | String |
+| `director_surnames` | `Director Surname` | | String |
+| `director_names_and_surnames` | | | String |
 | `company_registration_number` | `Company Registration` | String |
 | `central_supplier_database_number` | `CSD Supplier Number` | | String |
 | `implementation_location_province` | `Province` but **not** `Company Location` | | String |
-| `implementation_location_district_municipality` | String | `District` |
+| `implementation_location_district_municipality` | `District` | String |
 | `implementation_location_local_municipality` | | String |
 | `implementation_location_facility` | `Hospital` | | String |
 | `implementation_location_other` | `Locality` | | String |
