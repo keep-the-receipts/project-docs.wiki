@@ -120,17 +120,20 @@ It would be very cool if you outline what you're doing at https://hackdash.org/d
 
 ### Specific questions
 
-### Detail on water-related contracts
+#### Detail on water-related contracts
 
 There are various community groups looking at water delivery in districts of the Eastern Cape, for instance. Getting information from DWS, the Water Boards or municipalities about deliveries/contracts/SLAs is nearly impossible but matching contracts to community observations might enable us to get somewhere. Sarah Baartman/Makana, Instika Yethu, Ngqushwa, Great Kei, Mbasha, Mnquma.
 
-#### Compare suppliers and declarations of interests
+##### Compare suppliers and declarations of interests
 
 [Declarations of interests](https://www.pa.org.za/interests/) (businesss etc owned by ministers that could cause conflict of interest)
 
-### Can we enhance the data with director names/IDs/addresses where this is not already included?
+#### Can we enhance the data with director names/IDs/addresses where this is not already included?
 
-### Who are the top 5 suppliers by contract size and scope per province?
+#### Who are the top 5 suppliers by contract size and scope per province?
 
+#### More questions
+
+Questions can be posed on https://github.com/keep-the-receipts/data-questions/issues
 
 
