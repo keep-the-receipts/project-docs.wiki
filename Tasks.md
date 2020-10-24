@@ -31,10 +31,9 @@ Review files according to the [review guidelines](https://github.com/South-Afric
 
 Drag the task to the "Data passes visual inspection" column on the project board when merged.
 
+# 6. Prepare the metadata for uploading to data.keepthereceipts.org.za
 
-# 6. Import a file to data.keepthereceipts.org.za
-
-Create a new dataset for each file that has not been uploaded.
+[![Cleaning and uploading extracted datasets to keepthereceipts.org.za](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=710)
 
 | Field | How to fill it |
 |-------|----------------|
@@ -47,6 +46,11 @@ Create a new dataset for each file that has not been uploaded.
 | Trusted archive URL | Make archive.org visit the Online source URL by pasting the URL into their [Save Page Now](https://archive.org/web/) feature |
 | Dataset version description | `Initial version` is fine for the first upload. |
 | File | Upload the CSV there |
+
+
+# 6. Import a file to data.keepthereceipts.org.za
+
+Create a new dataset for each file that has not been uploaded including the metadata prepared in the previous task.
 
 Visit https://keepthereceipts.org.za and check that the file looks right - that the key columns are working properly.
 
