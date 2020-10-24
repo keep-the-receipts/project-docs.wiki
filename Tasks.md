@@ -9,17 +9,17 @@ All opportunities for this task have been claimed
 
 # 2. Ensure the files are in their correct locations
 
-**Who can take this task?** Anyone
-**How do I complete this task?** Make a Pull Request
+- **Who can take this task?** Anyone
+- **How do I complete this task?** Make a Pull Request
 
 [Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
 
 # 3. Name columns that fit in our defined data model and clean specific columns
 
-**Who can take this task?** Anyone
-**How do I complete this task?** Make a Pull Request
-**What skills do I need?** Spreadsheet or other data manipulation tools supporting CSV
+- **Who can take this task?** Anyone
+- **How do I complete this task?** Make a Pull Request
+- **What skills do I need?** Spreadsheet or other data manipulation tools supporting CSV
 
 See the [defined columns](Data-models-and-standards#abstract-records-of-amounts) format)
 
@@ -40,6 +40,11 @@ Clean the columns to be imported according to the [Abstract Records of Amounts](
 3. clean the renamed column. Delete the values that can't fit the specification in the cleaned column and leave them in place in the other column.
 
 # 5. Review open pull requests for extracted files
+
+- **Who can take this task?** Anyone who has had one of their pull requests to this repository merged.
+- **How do I complete this task?**
+  - If you have been given merge rights (it will show a Merge button), you can merge.
+  - If you have not, comment on the pull request for any necessary corrections, or comment "Meets review guidelines - ready to merge".
 
 Review files according to the [review guidelines](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
 
