@@ -157,4 +157,5 @@ When posing a question, make sure to provide contact details if you'd like someo
 
 Have a look at the open issues and discuss implementation options with the maintainers as comments
 
-- 
+- https://github.com/keep-the-receipts/keepthereceipts-frontend
+- https://github.com/keep-the-receipts/procurement-portal-backend/issues
