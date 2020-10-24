@@ -85,6 +85,7 @@ Same as [reviewing PRs for data extraction tasks](#2-Review-open-pull-requests-f
 
 - **Who can take this task?** Anyone.
 - **How do I complete this task?** Comment on the **issue**.
+- **Which files should I do this for?** Look for issues that are left of the _Data uploaded to portal_ column on the [data extraction project board](https://github.com/orgs/keep-the-receipts/projects/1)
 
 See the upload task for where this information will be used and how it should be prepared.
 
@@ -105,6 +106,7 @@ See the upload task for where this information will be used and how it should be
 
 - **Who can take this task?** Anyone who has been given admin access to data.keepthereceipts.org.za
 - **How do I complete this task?** Complete uploading the file and checking it on keepthereceipts.org.za
+- **Which files should I do this for?** Look for issues that are left of the _Data uploaded to portal_ column on the [data extraction project board](https://github.com/orgs/keep-the-receipts/projects/1)
 
 [![Cleaning and uploading extracted datasets to keepthereceipts.org.za](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=710)
 
