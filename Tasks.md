@@ -45,6 +45,8 @@ Drag the task to the "Data passes visual inspection" column on the [project boar
 
 ## 4. Name columns that fit in our defined data model and clean specific columns
 
+[![Ensuring files are in the correct location](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=181)
+
 - **Who can take this task?** Anyone
 - **How do I complete this task?** Make a Pull Request
 - **What skills do I need?** Spreadsheet or other data manipulation tools supporting CSV
