@@ -9,10 +9,17 @@ All opportunities for this task have been claimed
 
 # 2. Ensure the files are in their correct locations
 
+**Who can take this task?** Anyone
+**How do I complete this task?** Make a Pull Request
+
 [Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
 
 # 3. Name columns that fit in our defined data model and clean specific columns
+
+**Who can take this task?** Anyone
+**How do I complete this task?** Make a Pull Request
+**What skills do I need?** Spreadsheet or other data manipulation tools supporting CSV
 
 See the [defined columns](Data-models-and-standards#abstract-records-of-amounts) format)
 
