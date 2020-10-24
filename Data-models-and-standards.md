@@ -29,7 +29,13 @@ For files from the [OCPO data](http://ocpo.treasury.gov.za/COVID19/Pages/default
     - All departments e.g. `Provincial Government/Gauteng/Departments/GAUTENG PROVINCIAL GOVERNMENT.csv`
     - Specific department e.g. `Provincial Government/Gauteng/Human Settlements/GAUTENG HUMAN SETTLEMENTS Procurement for COVID-19 Report.csv`
 
+#### Pass 1/2/final
 
+_Pass 1_ files should have the suffix ` - pass 1`.
+
+_Pass 2_ files should have the suffix ` - pass 2`.
+
+Final approved files should have no suffix in the name.
 
 
 ### Multiple values in a field
