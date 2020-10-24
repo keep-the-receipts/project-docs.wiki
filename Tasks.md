@@ -4,7 +4,7 @@ These tasks are intended to get the COVID-19 procurement data ready for analysis
 
 ## ~~1. Extract Tables of order records from PDF to CSV~~
 
-~~See [Getting started](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#basic-steps-to-get-started)~~
+~~See [Getting started](https://github.com/keep-the-receipts/data-extraction/blob/master/README.md#basic-steps-to-get-started)~~
 
 ~~See [video](https://www.youtube.com/watch?v=c4rBE-BUiv0&feature=emb_title)~~
 
@@ -22,7 +22,7 @@ All opportunities for this task have been claimed
   - If you have been given merge rights (it will show a Merge button), you can merge.
   - If you have not, comment on the pull request for any necessary corrections, or comment "Meets review guidelines - ready to merge".
 
-Review files according to the [review guidelines](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
+Review files according to the [review guidelines](https://github.com/keep-the-receipts/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
 
 Drag the task to the "Data passes visual inspection" column on the project board when merged.
 
@@ -38,7 +38,7 @@ Drag the task to the "Data passes visual inspection" column on the project board
 3. Comment that you're moving it.
 4. Create a pull request with your move to the correct location, referencing the issue number like "Fixes #123"
 
-[Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
+[Correct file locations](https://github.com/keep-the-receipts/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
 
 ## 4. Name columns that fit in our defined data model and clean specific columns
@@ -52,7 +52,7 @@ See the [defined columns](Data-models-and-standards#abstract-records-of-amounts)
 
 ### Unknown columns
 
-For columns that don't fit in the data model, [check if there's already an issue prefixed with `Column needed`](https://github.com/South-Africa-Government-Procurement/procurement-portal-backend/issues) for this sort of column, otherwise create one with details of your example (which file, copy or screenshot of the column heading and a range of example values)
+For columns that don't fit in the data model, [check if there's already an issue prefixed with `Column needed`](https://github.com/keep-the-receipts/procurement-portal-backend/issues) for this sort of column, otherwise create one with details of your example (which file, copy or screenshot of the column heading and a range of example values)
 
 ### Format the renamed columns to be imported according to the specification
 
