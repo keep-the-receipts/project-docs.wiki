@@ -8,11 +8,14 @@ These tasks are intended to get the COVID-19 procurement data ready for analysis
 
 ~~See [video](https://www.youtube.com/watch?v=c4rBE-BUiv0&feature=emb_title)~~
 
-~~Please also read the [Frequently Asked Questions](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#faq) before starting for common issues.~~
+~~Please also read the [Frequently Asked Questions](https://github.com/keep-the-receipts/data-extraction/blob/master/README.md#faq) before starting for common issues.~~
 
 All opportunities for this task have been claimed
 
 ## 2. Review open pull requests for extracted files
+
+[![How to review data extraction tasks](http://i3.ytimg.com/vi/KAoQswQZkvg/hqdefault.jpg)](https://youtu.be/KAoQswQZkvg)
+
 
 - **Who can take this task?** Anyone who has had one of their pull requests to this repository merged.
 - **How do I complete this task?**
