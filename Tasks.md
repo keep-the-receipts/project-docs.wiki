@@ -1,4 +1,8 @@
-# ~~1. Extract Tables of order records from PDF to CSV~~
+# Extracting COVID-19 contracting data
+
+These tasks are intended to get the COVID-19 procurement data ready for analysis and importing to keepthereceipts.org.za for easy exploration.
+
+## ~~1. Extract Tables of order records from PDF to CSV~~
 
 ~~See [Getting started](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#basic-steps-to-get-started)~~
 
@@ -7,7 +11,7 @@
 All opportunities for this task have been claimed
 
 
-# 2. Ensure the files are in their correct locations
+## 2. Ensure the files are in their correct locations
 
 - **Who can take this task?** Anyone
 - **How do I complete this task?** Make a Pull Request
@@ -21,7 +25,7 @@ All opportunities for this task have been claimed
 [Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
 
-# 3. Name columns that fit in our defined data model and clean specific columns
+## 3. Name columns that fit in our defined data model and clean specific columns
 
 - **Who can take this task?** Anyone
 - **How do I complete this task?** Make a Pull Request
@@ -29,11 +33,11 @@ All opportunities for this task have been claimed
 
 See the [defined columns](Data-models-and-standards#abstract-records-of-amounts) format)
 
-## Unknown columns
+### Unknown columns
 
 For columns that don't fit in the data model, [check if there's already an issue prefixed with `Column needed`](https://github.com/South-Africa-Government-Procurement/procurement-portal-backend/issues) for this sort of column, otherwise create one with details of your example (which file, copy or screenshot of the column heading and a range of example values)
 
-## Format the renamed columns to be imported according to the specification
+### Format the renamed columns to be imported according to the specification
 
 Clean the columns to be imported according to the [Abstract Records of Amounts](Data-models-and-standards#abstract-records-of-amounts) format
 
@@ -45,7 +49,7 @@ Clean the columns to be imported according to the [Abstract Records of Amounts](
 2. rename one of those and keep the original name on the other
 3. clean the renamed column. Delete the values that can't fit the specification in the cleaned column and leave them in place in the other column.
 
-# 5. Review open pull requests for extracted files
+## 5. Review open pull requests for extracted files
 
 - **Who can take this task?** Anyone who has had one of their pull requests to this repository merged.
 - **How do I complete this task?**
@@ -56,7 +60,7 @@ Review files according to the [review guidelines](https://github.com/South-Afric
 
 Drag the task to the "Data passes visual inspection" column on the project board when merged.
 
-# 6. Prepare the metadata for uploading to data.keepthereceipts.org.za
+## 6. Prepare the metadata for uploading to data.keepthereceipts.org.za
 
 - **Who can take this task?** Anyone.
 - **How do I complete this task?** Comment on the **issue**.
@@ -76,7 +80,7 @@ Drag the task to the "Data passes visual inspection" column on the project board
 | File | Upload the CSV there |
 
 
-# 6. Import a file to data.keepthereceipts.org.za
+## 6. Import a file to data.keepthereceipts.org.za
 
 - **Who can take this task?** Anyone who has been given admin access to data.keepthereceipts.org.za
 - **How do I complete this task?** Complete uploading the file and checking it on keepthereceipts.org.za
@@ -90,6 +94,14 @@ Drag the task to the _Data uploaded to portal_ column on the project board when 
 Remember to thank the person in the datset and let them know that it's available on keepthereceipts.org.za when done.
 
 
-## Corrections
+### Corrections
 
 Corrections to alread-uploaded files are added as **new dataset versions** to the existing dataset, with a note in the version description explaining what is being corrected - e.g. "Fix buyer_name column".
+
+# Other task options
+
+These tasks are not eligible for Hacktoberfest contributions
+
+## Analysis, visualisation
+
+We 
