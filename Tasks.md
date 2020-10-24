@@ -11,6 +11,12 @@ All opportunities for this task have been claimed
 
 - **Who can take this task?** Anyone
 - **How do I complete this task?** Make a Pull Request
+- **Which files can I do this on?** Do this for the already-merged pull requests, or for your own not-yet-merged pull requests.
+
+1. Check if there's an issue for a file in the wrong location
+2. Create an issue for a file you'd like to move
+3. Comment that you're moving it.
+4. Create a pull request with your move to the correct location, referencing the issue number like "Fixes #123"
 
 [Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
