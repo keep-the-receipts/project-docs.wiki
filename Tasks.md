@@ -1,8 +1,10 @@
-# 1. Extract Tables of order records from PDF to CSV
+# ~~1. Extract Tables of order records from PDF to CSV~~
 
-See [Getting started](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#basic-steps-to-get-started)
+~~See [Getting started](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#basic-steps-to-get-started)~~
 
-Please also read the [Frequently Asked Questions](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#faq) before starting for common issues.
+~~Please also read the [Frequently Asked Questions](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#faq) before starting for common issues.~~
+
+All opportunities for this task have been claimed
 
 
 # 2. Ensure the files are in their correct locations
