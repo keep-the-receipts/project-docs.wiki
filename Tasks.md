@@ -12,7 +12,7 @@ All opportunities for this task have been claimed
 [Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
 
-# 3. Name columns that fit in our defined data model
+# 3. Name columns that fit in our defined data model and clean specific columns
 
 See the [defined columns](Data-models-and-standards#abstract-records-of-amounts) format)
 
@@ -20,10 +20,17 @@ See the [defined columns](Data-models-and-standards#abstract-records-of-amounts)
 
 For columns that don't fit in the data model, [check if there's already an issue prefixed with `Column needed`](https://github.com/South-Africa-Government-Procurement/procurement-portal-backend/issues) for this sort of column, otherwise create one with details of your example (which file, copy or screenshot of the column heading and a range of example values)
 
-# 4. Format the renamed columns to be imported according to the specification
+## Format the renamed columns to be imported according to the specification
 
 Clean the columns to be imported according to the [Abstract Records of Amounts](Data-models-and-standards#abstract-records-of-amounts) format
 
+**Do not clean any more columns than are specified in [Abstract Records of Amounts](Data-models-and-standards#abstract-records-of-amounts)** - the data-extraction repository is intended to represent the original data, but make allow importing Rand amounts as decimals and dates as dates. Any further cleaning introduces interpretation. Copy the file to a different repository for the specific cleaning you are doing.
+
+**Avoid losing information** - if there are values in the columns cleaned here that can't fit the specification, like `Not available` in Rand  or data columns, rather
+
+1. duplicate the column
+2. rename one of those and keep the original name on the other
+3. clean the renamed column. Delete the values that can't fit the specification in the cleaned column and leave them in place in the other column.
 
 # 5. Review open pull requests for extracted files
 
