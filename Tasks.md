@@ -153,4 +153,8 @@ Questions can be posed and found to explore on https://github.com/keep-the-recei
 
 When posing a question, make sure to provide contact details if you'd like someone to collaborate.
 
+## Contribute to the keepthereceipts.org.za code
 
+Have a look at the open issues and discuss implementation options with the maintainers as comments
+
+- 
