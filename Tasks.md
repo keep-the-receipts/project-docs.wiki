@@ -27,7 +27,7 @@ All opportunities for this task have been claimed
 3. Once the PR has been merged, if it includes all the tables required from the original file, ensure the issue is closed. Easiest way to access the issue is to click on the hyperlinked number (e.g. #123) and then clicking Close at the bottom. Sometimes this will already be done if the pull request referenced the issue in a particular manner.
 4. Drag the task to the "Data passes visual inspection" column on the [project board](https://github.com/orgs/keep-the-receipts/projects/1) when merged.
 
-## 3. Ensure the files are in their correct locations
+## 3. Ensure the files are in their correct locations and names
 
 [![Ensuring files are in the correct location](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=75)
 
@@ -35,12 +35,12 @@ All opportunities for this task have been claimed
 - **How do I complete this task?** Make a Pull Request referring to this task
 - **Which files can I do this on?** Do this for the already-merged pull requests, or for your own not-yet-merged pull requests.
 
+[Correct file locations and names](https://github.com/keep-the-receipts/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
+
 1. Check if there's an issue for a file in the wrong location
 2. Create an issue for a file you'd like to move
 3. Comment that you're moving it.
 4. Create a pull request with your move to the correct location, referencing the issue number like "Fixes #123"
-
-[Correct file locations](https://github.com/keep-the-receipts/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
 
 ## 4. Name columns that fit in our defined data model and clean specific columns
