@@ -28,7 +28,7 @@ Once the PR has been merged, please close the associated issue. Easiest way to a
 
 Drag the task to the "Data passes visual inspection" column on the [project board](https://github.com/orgs/keep-the-receipts/projects/1) when merged.
 
-_NOTE: pull request can be closed after merged_
+_NOTE: The github can be closed after all pull requests (usually just one) for the data extraction task of this issue have been completed_
 
 ## 3. Ensure the files are in their correct locations
 
