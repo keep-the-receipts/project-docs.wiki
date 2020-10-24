@@ -12,7 +12,7 @@ These tasks are intended to get the COVID-19 procurement data ready for analysis
 
 All opportunities for this task have been claimed
 
-## 1. Review open pull requests for extracted files
+## 2. Review open pull requests for extracted files
 
 - **Who can take this task?** Anyone who has had one of their pull requests to this repository merged.
 - **How do I complete this task?**
@@ -38,7 +38,7 @@ Drag the task to the "Data passes visual inspection" column on the project board
 [Correct file locations](https://github.com/South-Africa-Government-Procurement/project-docs/wiki/Data-models-and-standards#file-locations) for the data extraction repository
 
 
-## 3. Name columns that fit in our defined data model and clean specific columns
+## 4. Name columns that fit in our defined data model and clean specific columns
 
 - **Who can take this task?** Anyone
 - **How do I complete this task?** Make a Pull Request
@@ -62,6 +62,9 @@ Clean the columns to be imported according to the [Abstract Records of Amounts](
 1. duplicate the column
 2. rename one of those and keep the original name on the other
 3. clean the renamed column. Delete the values that can't fit the specification in the cleaned column and leave them in place in the other column.
+
+
+## 5. Review 
 
 
 ## 6. Prepare the metadata for uploading to data.keepthereceipts.org.za
