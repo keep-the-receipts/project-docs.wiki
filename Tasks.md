@@ -26,6 +26,7 @@ Review files according to the [review guidelines](https://github.com/keep-the-re
 
 Drag the task to the "Data passes visual inspection" column on the [project board](https://github.com/orgs/keep-the-receipts/projects/1) when merged.
 
+_NOTE: pull request can be closed after merged_
 
 ## 3. Ensure the files are in their correct locations
 
