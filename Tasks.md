@@ -51,7 +51,7 @@ _NOTE: pull request can be closed after merged_
 [![Ensuring files are in the correct location](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=181)
 
 - **Who can take this task?** Anyone
-- **How do I complete this task?** Make a Pull Request
+- **How do I complete this task?** Make a Pull Request referring to this task
 - **What skills do I need?** Spreadsheet or other data manipulation tools supporting CSV
 - **Which files can I do this on?** Do this for the already-merged pull requests. Do not do this for your un-merged extraction tasks - we would like an initial merged version representing the data as-is, then we can clean columns in a separate pull requests. This will provide a history of changes to the file which is important to know where errors crept in later.
 
