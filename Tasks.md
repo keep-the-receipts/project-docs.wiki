@@ -35,7 +35,7 @@ _NOTE: pull request can be closed after merged_
 [![Ensuring files are in the correct location](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=75)
 
 - **Who can take this task?** Anyone
-- **How do I complete this task?** Make a Pull Request
+- **How do I complete this task?** Make a Pull Request referring to this task
 - **Which files can I do this on?** Do this for the already-merged pull requests, or for your own not-yet-merged pull requests.
 
 1. Check if there's an issue for a file in the wrong location
@@ -74,7 +74,11 @@ Clean the columns to be imported according to the [Abstract Records of Amounts](
 3. clean the renamed column. Delete the values that can't fit the specification in the cleaned column and leave them in place in the other column.
 
 
-## 5. Review 
+## 5. Review Pull Requests for correct file location, column renaming and specific column cleaning
+
+Same as [reviewing PRs for data extraction tasks](#2-Review-open-pull-requests-for-extracted-files) but also review to check it's consistent with the instructions of the relevant task
+
+
 
 
 ## 6. Prepare the metadata for uploading to data.keepthereceipts.org.za
