@@ -110,13 +110,11 @@ See the upload task for where this information will be used and how it should be
 
 [![Cleaning and uploading extracted datasets to keepthereceipts.org.za](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=710)
 
-Create a new dataset for each file that has not been uploaded including the metadata prepared in the previous task.
-
-Visit https://keepthereceipts.org.za and check that the file looks right - that the key columns are working properly.
-
-Drag the task to the _Data uploaded to portal_ column on the project board when uploaded.
-
-Remember to thank the person in the datset and let them know that it's available on keepthereceipts.org.za when done.
+1. Comment on the issue that you are uploading it, and assign yourself in addition to other assignees.
+2. Create a new dataset for each file that has not been uploaded including the metadata prepared in the previous task.
+3. Visit https://keepthereceipts.org.za and check that the file looks right - that the key columns are working properly.
+4. Drag the task to the _Data uploaded to portal_ column on the project board when uploaded.
+5. Thank the contributors in a comment on the issue let them know that it's available on keepthereceipts.org.za when done. Ideally with a link to the data filtered to show that dataset.
 
 
 ### Corrections
