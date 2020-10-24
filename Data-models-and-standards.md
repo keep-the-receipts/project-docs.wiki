@@ -67,7 +67,7 @@ All data should be normalised to the following column names. If in doubt, normal
 | `director_names_and_surnames` | | | String |
 | `company_registration_number` | `Company Registration` | | String |
 | `central_supplier_database_number` | `CSD Supplier Number` | | String |
-| `implementation_location_province` | `Province` but **not** `Company Location` | | String |
+| `implementation_location_province` | `Province` but **not** `Company Location` | **Add this** for provincial departments as the province name, e.g. `Free State` if there is no such column already. | String |
 | `implementation_location_district_municipality` | `District` | | String |
 | `implementation_location_local_municipality` | | | String |
 | `implementation_location_facility` | `Hospital` | | String |
