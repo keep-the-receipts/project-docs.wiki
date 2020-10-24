@@ -6,6 +6,8 @@ These tasks are intended to get the COVID-19 procurement data ready for analysis
 
 ~~See [Getting started](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#basic-steps-to-get-started)~~
 
+~~See [video](https://www.youtube.com/watch?v=c4rBE-BUiv0&feature=emb_title)~~
+
 ~~Please also read the [Frequently Asked Questions](https://github.com/South-Africa-Government-Procurement/data-extraction/blob/master/README.md#faq) before starting for common issues.~~
 
 All opportunities for this task have been claimed
@@ -104,4 +106,5 @@ These tasks are not eligible for Hacktoberfest contributions
 
 ## Analysis, visualisation
 
-We 
+It would be very cool if you outline what you're doing at https://hackdash.org/dashboards/keepit and showcase what's done in screenshots or a video posted to your hackdash project
+
