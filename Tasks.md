@@ -106,7 +106,7 @@ See the upload task for where this information will be used and how it should be
 
 - **Who can take this task?** Anyone who has been given admin access to data.keepthereceipts.org.za
 - **How do I complete this task?** Complete uploading the file and checking it on keepthereceipts.org.za
-- **Which files should I do this for?** Look for issues that are left of the _Data uploaded to portal_ column on the [data extraction project board](https://github.com/orgs/keep-the-receipts/projects/1)
+- **Which files should I do this for?** Look for issues that are left of the _Data uploaded to portal_ column on the [data extraction project board](https://github.com/orgs/keep-the-receipts/projects/1) that already have metadata, renamed and cleaned columns - see tasks above for what they would look like.
 
 [![Cleaning and uploading extracted datasets to keepthereceipts.org.za](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=710)
 
