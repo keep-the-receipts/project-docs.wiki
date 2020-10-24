@@ -82,7 +82,7 @@ Drag the task to the "Data passes visual inspection" column on the project board
 | File | Upload the CSV there |
 
 
-## 6. Import a file to data.keepthereceipts.org.za
+## 7. Import a file to data.keepthereceipts.org.za
 
 - **Who can take this task?** Anyone who has been given admin access to data.keepthereceipts.org.za
 - **How do I complete this task?** Complete uploading the file and checking it on keepthereceipts.org.za
@@ -102,9 +102,27 @@ Corrections to alread-uploaded files are added as **new dataset versions** to th
 
 # Other task options
 
-These tasks are not eligible for Hacktoberfest contributions
+You are not restricted to any dataset. Just explore something you're keen on, explore one of the questions posed below, contribute to the keepthereceipts.org.za code, or build something of your own!
+
+These tasks are not eligible for Hacktoberfest contributions.
 
 ## Analysis, visualisation
 
 It would be very cool if you outline what you're doing at https://hackdash.org/dashboards/keepit and showcase what's done in screenshots or a video posted to your hackdash project
+
+### Specific questions
+
+### Detail on water-related contracts
+
+There are various community groups looking at water delivery in districts of the Eastern Cape, for instance. Getting information from DWS, the Water Boards or municipalities about deliveries/contracts/SLAs is nearly impossible but matching contracts to community observations might enable us to get somewhere. Sarah Baartman/Makana, Instika Yethu, Ngqushwa, Great Kei, Mbasha, Mnquma.
+
+#### Compare suppliers and declarations of interests
+
+[Declarations of interests](https://www.pa.org.za/interests/) (businesss etc owned by ministers that could cause conflict of interest)
+
+### Can we enhance the data with director names/IDs/addresses where this is not already included?
+
+### Who are the top 5 suppliers by contract size and scope per province?
+
+
 
