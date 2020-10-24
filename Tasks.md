@@ -145,6 +145,8 @@ There are various community groups looking at water delivery in districts of the
 
 #### More questions
 
-Questions can be posed on https://github.com/keep-the-receipts/data-questions/issues
+Questions can be posed and found to explore on https://github.com/keep-the-receipts/data-questions/issues
+
+When posing a question, make sure to provide contact details if you'd like someone to collaborate.
 
 
