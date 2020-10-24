@@ -52,6 +52,9 @@ Drag the task to the "Data passes visual inspection" column on the project board
 
 # 6. Prepare the metadata for uploading to data.keepthereceipts.org.za
 
+- **Who can take this task?** Anyone.
+- **How do I complete this task?** Comment on the **issue**.
+
 [![Cleaning and uploading extracted datasets to keepthereceipts.org.za](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=710)
 
 | Field | How to fill it |
@@ -68,6 +71,9 @@ Drag the task to the "Data passes visual inspection" column on the project board
 
 
 # 6. Import a file to data.keepthereceipts.org.za
+
+- **Who can take this task?** Anyone who has been given admin access to data.keepthereceipts.org.za
+- **How do I complete this task?** Complete uploading the file and checking it on keepthereceipts.org.za
 
 Create a new dataset for each file that has not been uploaded including the metadata prepared in the previous task.
 
