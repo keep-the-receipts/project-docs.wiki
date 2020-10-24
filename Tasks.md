@@ -29,6 +29,9 @@ Drag the task to the "Data passes visual inspection" column on the [project boar
 
 ## 3. Ensure the files are in their correct locations
 
+https://youtu.be/zBNsxgDXFLc?t=75
+[![Ensuring files are in the correct location](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=75)
+
 - **Who can take this task?** Anyone
 - **How do I complete this task?** Make a Pull Request
 - **Which files can I do this on?** Do this for the already-merged pull requests, or for your own not-yet-merged pull requests.
