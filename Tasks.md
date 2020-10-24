@@ -69,6 +69,7 @@ Clean the columns to be imported according to the [Abstract Records of Amounts](
 1. duplicate the column
 2. rename one of those and keep the original name on the other
 3. clean the renamed column. Delete the values that can't fit the specification in the cleaned column and leave them in place in the other column.
+4. Save as CSV with comma as delimiter (And UTF-8 as encoding, if you see that option)
 
 
 ## 5. Review Pull Requests for correct file location, column renaming and specific column cleaning
