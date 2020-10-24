@@ -24,7 +24,7 @@ All opportunities for this task have been claimed
 
 Review files according to the [review guidelines](https://github.com/keep-the-receipts/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
 
-Drag the task to the "Data passes visual inspection" column on the project board when merged.
+Drag the task to the "Data passes visual inspection" column on the [project board](https://github.com/orgs/keep-the-receipts/projects/1) when merged.
 
 
 ## 3. Ensure the files are in their correct locations
