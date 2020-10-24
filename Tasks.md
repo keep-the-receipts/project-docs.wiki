@@ -22,13 +22,10 @@ All opportunities for this task have been claimed
   - If you have been given merge rights (it will show a Merge button), you can merge.
   - If you have not, comment on the pull request for any necessary corrections, or comment "Meets review guidelines - ready to merge".
 
-Review files according to the [review guidelines](https://github.com/keep-the-receipts/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
-
-Once the PR has been merged, please close the associated issue. Easiest way to access the issue is to click on the hyperlinked number (e.g. #123). 
-
-Drag the task to the "Data passes visual inspection" column on the [project board](https://github.com/orgs/keep-the-receipts/projects/1) when merged.
-
-_NOTE: The github can be closed after all pull requests (usually just one) for the data extraction task of this issue have been completed_
+1. Comment on the pull request that you are reviewing it
+2. Review files according to the [review guidelines](https://github.com/keep-the-receipts/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
+3. Once the PR has been merged, if it includes all the tables required from the original file, ensure the issue is closed. Easiest way to access the issue is to click on the hyperlinked number (e.g. #123) and then clicking Close at the bottom. Sometimes this will already be done if the pull request referenced the issue in a particular manner.
+4. Drag the task to the "Data passes visual inspection" column on the [project board](https://github.com/orgs/keep-the-receipts/projects/1) when merged.
 
 ## 3. Ensure the files are in their correct locations
 
