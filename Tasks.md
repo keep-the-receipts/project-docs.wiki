@@ -86,7 +86,7 @@ Same as [reviewing PRs for data extraction tasks](#2-Review-open-pull-requests-f
 - **Who can take this task?** Anyone.
 - **How do I complete this task?** Comment on the **issue**.
 
-[![Cleaning and uploading extracted datasets to keepthereceipts.org.za](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=710)
+See the upload task for where this information will be used and how it should be prepared.
 
 | Field | How to fill it |
 |-------|----------------|
@@ -105,6 +105,8 @@ Same as [reviewing PRs for data extraction tasks](#2-Review-open-pull-requests-f
 
 - **Who can take this task?** Anyone who has been given admin access to data.keepthereceipts.org.za
 - **How do I complete this task?** Complete uploading the file and checking it on keepthereceipts.org.za
+
+[![Cleaning and uploading extracted datasets to keepthereceipts.org.za](http://i3.ytimg.com/vi/zBNsxgDXFLc/hqdefault.jpg)](https://youtu.be/zBNsxgDXFLc?t=710)
 
 Create a new dataset for each file that has not been uploaded including the metadata prepared in the previous task.
 
