@@ -24,6 +24,8 @@ All opportunities for this task have been claimed
 
 Review files according to the [review guidelines](https://github.com/keep-the-receipts/data-extraction/blob/master/README.md#pull-request-review-checks) and request changes or merge. 
 
+Once the PR has been merged, please close the associated issue. Easiest way to access the issue is to click on the hyperlinked number (e.g. #123). 
+
 Drag the task to the "Data passes visual inspection" column on the [project board](https://github.com/orgs/keep-the-receipts/projects/1) when merged.
 
 _NOTE: pull request can be closed after merged_
