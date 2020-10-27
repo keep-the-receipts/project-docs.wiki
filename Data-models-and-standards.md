@@ -75,7 +75,7 @@ All data should be normalised to the following column names. If in doubt, normal
 | `implementation_location_other` | `Locality` | | String |
 | `procurement_method` | | | String |
 | `state_employee` | | | String |
-| `award_date` | | | [Date](#date-columns)
+| `award_date` | `Date letter issued` | | [Date](#date-columns)
 | `invoice_date` | | | [Date](#date-columns)
 | `invoice_receipt_date` | | | [Date](#date-columns)
 | `invoice_number` | | | String
