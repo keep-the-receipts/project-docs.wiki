@@ -67,6 +67,7 @@ All data should be normalised to the following column names. If in doubt, normal
 | `director_names_and_surnames` | | | String |
 | `company_registration_number` | `Company Registration` | | String |
 | `central_supplier_database_number` | `CSD Supplier Number` | | String |
+| `supplier_numbers_other` | `LOGIS & MAAA NUMBER OF THE SERVICE PROVIDER` | `MAAA0009035`
 | `implementation_location_province` | `Province` but **not** `Company Location` | | String. **Add this** for provincial departments as the province name, e.g. `Free State` if there is no such column already. |
 | `implementation_location_district_municipality` | `District` | | String |
 | `implementation_location_local_municipality` | | | String |
@@ -78,11 +79,12 @@ All data should be normalised to the following column names. If in doubt, normal
 | `invoice_date` | | | [Date](#date-columns)
 | `invoice_receipt_date` | | | [Date](#date-columns)
 | `invoice_number` | | | String
-| `order_number` | | | String
+| `order_number` | `Purchase order`, `Contract/Quotation` | `RT24-2017`, `UH139010` | String
 | `payment_number` | | | String
 | `payment_period` | | | String
 | `bbbee_status` | | | String
-
+| `reporting_period` | | | String
+| `implementation_status ` | | | String
 
 ### Buyer Name
 
