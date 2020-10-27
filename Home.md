@@ -8,7 +8,7 @@ The long term goal of this is to show how useful this data is, and normalise pub
 
 ## Who can participate?
 
-There is probably an opportunity for people with any skills to contribute. There are some tasks already-defined, but you can also indicate what your skills are and see if we can hook you up.
+There is probably an opportunity for people with any skills to contribute. There are some tasks already defined, but you can also indicate what your skills are and see where we can hook you up. You can even make your own suggestions and we can chat about how it fits into the bigger vision of the project.
 
 Particularly needed right now:
 
