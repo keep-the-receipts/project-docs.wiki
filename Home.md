@@ -28,6 +28,10 @@ If you would like to participate in civic technology more generally, you might a
 3. Join #codebridge-newlands and #tech-for-good
 4. Join our [meetup group](https://www.meetup.com/Codebridge/) for event announcements
 
+### Try the available tasks
+
+See the [task list](Tasks)
+
 
 ## Resources
 
