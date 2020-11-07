@@ -76,7 +76,7 @@ All data should be normalised to the following column names. If in doubt, normal
 | `procurement_method` |`Procurement Strategy` | | String |
 | `state_employee` | | | String |
 | `award_date` | `Date letter issued` | | [Date](#date-columns)
-| `invoice_date` | | | [Date](#date-columns)
+| `invoice_date` |`Order date` | | [Date](#date-columns)
 | `invoice_receipt_date` | | | [Date](#date-columns)
 | `invoice_number` | | | String
 | `order_number` | `Purchase order`, `Contract/Quotation` | `RT24-2017`, `UH139010` | String
